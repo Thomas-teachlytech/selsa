@@ -1,0 +1,51 @@
+deal_id,city,arv,offer_price,estimated_repairs,bedrooms,bathrooms,lead_source,status
+1,Philadelphia,202144,165311,78473,4,2,PPC,Dead
+2,Cleveland,263561,53824,52512,4,3,Driving for Dollars,New Lead
+3,Baltimore,164665,173490,29608,2,3,Referral,Under Contract
+4,Philadelphia,205603,183915,27340,2,2,PPC,Assigned
+5,Cleveland,307838,118778,11913,2,3,Referral,New Lead
+6,Cleveland,270372,76223,62086,4,3,Direct Mail,New Lead
+7,Cleveland,151557,101570,23429,3,1,Direct Mail,New Lead
+8,Cleveland,231078,46521,23907,3,2,Direct Mail,Assigned
+9,Baltimore,214632,114659,45489,5,2,Referral,Under Contract
+10,Cleveland,141713,136990,20088,4,2,Driving for Dollars,Dead
+11,Baltimore,176591,148483,25588,2,3,Driving for Dollars,New Lead
+12,Atlanta,125444,161426,48395,3,2,PPC,New Lead
+13,Philadelphia,327401,54254,70155,4,2,PPC,New Lead
+14,Cleveland,126522,91939,48214,2,2,Driving for Dollars,New Lead
+15,Atlanta,193183,77073,10469,5,3,Cold Calling,Under Contract
+16,Philadelphia,166904,194382,53295,3,1,Referral,Dead
+17,Philadelphia,100737,71785,44488,3,2,Referral,Assigned
+18,Philadelphia,239719,104570,48040,1,1,Referral,Assigned
+19,Atlanta,272425,120577,26975,2,2,Cold Calling,Under Contract
+20,Baltimore,160163,194378,25912,1,2,PPC,New Lead
+21,Atlanta,127883,76950,38086,5,3,PPC,Under Contract
+22,Cleveland,317998,153707,25115,1,1,Referral,Under Contract
+23,Cleveland,166107,118696,62573,4,3,PPC,Under Contract
+24,Atlanta,262883,138611,74223,3,1,Referral,Dead
+25,Philadelphia,107257,118928,21052,1,3,Driving for Dollars,Dead
+26,Baltimore,92372,119904,25741,1,1,Driving for Dollars,Under Contract
+27,Baltimore,142079,110838,67368,2,3,PPC,Under Contract
+28,Baltimore,290932,128870,53986,2,1,Cold Calling,Dead
+29,Baltimore,314627,146771,15103,1,1,PPC,Under Contract
+30,Philadelphia,339020,152170,45050,4,1,Direct Mail,Dead
+31,Baltimore,218084,151987,11740,1,1,Referral,Dead
+32,Philadelphia,346062,155896,65270,4,2,Direct Mail,Assigned
+33,Cleveland,89359,140796,22579,1,3,PPC,Assigned
+34,Philadelphia,255331,132648,57805,5,1,Driving for Dollars,Dead
+35,Cleveland,226199,119128,30165,5,1,Referral,Under Contract
+36,Baltimore,181261,130749,12775,1,2,PPC,Under Contract
+37,Atlanta,188101,48286,40752,2,3,Cold Calling,Under Contract
+38,Cleveland,291113,149794,43930,4,2,PPC,Assigned
+39,Cleveland,300255,144299,56774,5,1,Cold Calling,New Lead
+40,Philadelphia,173790,170317,38651,4,1,Driving for Dollars,Dead
+41,Atlanta,317824,189800,72885,3,1,Cold Calling,New Lead
+42,Cleveland,266225,53640,25997,2,1,Direct Mail,New Lead
+43,Philadelphia,313138,43912,75180,2,1,Direct Mail,Under Contract
+44,Baltimore,204834,61752,73003,3,2,Direct Mail,New Lead
+45,Cleveland,170928,99715,44009,2,1,Direct Mail,Under Contract
+46,Baltimore,161757,47997,53671,5,3,Direct Mail,New Lead
+47,Cleveland,164355,186692,79939,3,3,Cold Calling,Dead
+48,Cleveland,179938,110381,27582,5,3,Direct Mail,Assigned
+49,Atlanta,297456,94268,39844,5,1,Referral,Assigned
+50,Cleveland,104777,109069,48429,3,1,Cold Calling,Under Contract
